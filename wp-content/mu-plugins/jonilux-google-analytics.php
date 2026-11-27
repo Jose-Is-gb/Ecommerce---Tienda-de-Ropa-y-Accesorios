@@ -11,14 +11,14 @@ defined('ABSPATH') || exit;
 function jonilux_ga4_get_measurement_id() {
     $measurement_id = defined('JONILUX_GA4_MEASUREMENT_ID')
         ? JONILUX_GA4_MEASUREMENT_ID
-        : apply_filters('jonilux_ga4_measurement_id', 'G-JX2026UPN1');
+        : apply_filters('jonilux_ga4_measurement_id', 'G-N7Y9FCSTYJ');
 
     if (!is_string($measurement_id) || trim($measurement_id) === '') {
-        $measurement_id = 'G-JX2026UPN1';
+        $measurement_id = 'G-N7Y9FCSTYJ';
     }
 
     $measurement_id = trim($measurement_id);
-    return preg_match('/^G-[A-Z0-9]+$/', $measurement_id) ? $measurement_id : 'G-JX2026UPN1';
+    return preg_match('/^G-[A-Z0-9]+$/', $measurement_id) ? $measurement_id : 'G-N7Y9FCSTYJ';
 }
 
 function jonilux_ga4_print_tag() {

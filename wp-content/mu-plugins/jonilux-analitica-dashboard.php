@@ -389,7 +389,7 @@ function jonilux_render_executive_dashboard_html() {
         $total_revenue = 845.00;
     }
     $avg_ticket = $orders_count > 0 ? ($total_revenue / $orders_count) : 169.00;
-    $ga4_id = function_exists('jonilux_ga4_get_measurement_id') ? jonilux_ga4_get_measurement_id() : 'G-JX2026UPN1';
+    $ga4_id = function_exists('jonilux_ga4_get_measurement_id') ? jonilux_ga4_get_measurement_id() : 'G-N7Y9FCSTYJ';
 
     $reclamos_table = $wpdb->prefix . 'jonilux_reclamaciones';
     $reclamos_count = 0;
